@@ -28,4 +28,17 @@ stdlib.h
 string.h
 Requirements
 Code editor (CodeBlocks)
+How to Compile and Run
+
+Using GCC
+
+Download or clone this repository.
+
+Open a terminal in the project folder.
+
+Compile the source code using:
+
+gcc main.c -o movie_theater
+
+Run the program.
 
